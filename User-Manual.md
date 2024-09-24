@@ -1,12 +1,12 @@
 # Soundscape User Manual
 
-This document describes how to build and run the Soundscape Authoring web app.
+This document describes how to operate the Soundscape App.
 
 ## Overview
 
-Soundscape Authoring is a web app which allows users to create routed activities for use with the Soundscape iOS app.
+[Soundscape Community](https://apps.apple.com/us/app/soundscape-community/id6449701760) is an IOS app on the app store.
 
-## Tech Stack
+## Basic 
 
 - [Azure](https://azure.microsoft.com/)
   - Azure Database for PostgreSQL server
